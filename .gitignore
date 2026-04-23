@@ -137,3 +137,15 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Common app artifacts
+dist/
+coverage/
+*.local
+
+# Package manager files
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
