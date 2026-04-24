@@ -16,6 +16,21 @@ A small TypeScript todo app built with Vite.
 - `npm test` - run tests once
 - `npm run test:watch` - run tests in watch mode
 
+## Codex lifecycle scripts
+
+These scripts are intended to be used by Codex worktree lifecycle hooks.
+
+- `./scripts/setup.sh` - install dependencies needed to run, build, and test the project
+- `./scripts/cleanup.sh` - remove local install/build artifacts before a worktree is deleted
+
+## Task actions
+
+- Run app: `npm run dev`
+- Build: `npm run build`
+- Test: `npm test`
+- Watch tests: `npm run test:watch`
+- Preview production build: `npm run preview`
+
 ## CI
 
 GitHub Actions runs on every push and pull request:
